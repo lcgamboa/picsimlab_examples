@@ -1,7 +1,7 @@
 version,0,0,0:0.9.3
 scale,0,0,0:1.000000
-position,622,31,651:447
-boardp,32,27,587:394
+position,622,31,856:451
+boardp,32,27,576:326
 spare_on,0,0,0:1
 osc_on,0,0,0:0
 useAlias,0,0,0:0
@@ -10,6 +10,8 @@ bgcolor,0,0,0:#323232
 osc_cfg,13,392,0:1.000000,0.000000,1,1,2.500000,1,5,1,0,0
 osc_ch1,0,0,0:2.000000,0.000000,1,#FF0000,0,17  PB3/~11
 osc_ch2,0,0,0:2.000000,0.000000,0,#00FF00,0,2  PD0/0
-IO UART,29,169,0:17,16,9600,/dev/tnt6
+IO UART,29,169,0:17,13,9600,/dev/tnt6
 VCD Dump,27,11,0:2,3,16,17,0,0,0,0,0
 Text Box,299,177,0:12,5,4,https://lcgamboa.github.io/picsimlab_examples/board_Arduino_Uno.html#board_Arduino_Uno_atmega328p_softserial%Examplesource info
+IO Virtual Term,432,165,0:3,2,1,9600,1,361,499,531,408,0,*
+IO Virtual Term,634,163,0:14,13,1,9600,1,896,498,531,408,0,*
