@@ -1,6 +1,6 @@
 version,0,0,0:0.9.3
 scale,0,0,0:1.000000
-position,588,19,536:842
+position,588,19,536:880
 boardp,0,19,578:336
 spare_on,0,0,0:1
 osc_on,0,0,0:0
@@ -14,3 +14,4 @@ LCD ili9341,5,3,0:19,17,5,11,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 Buzzer,293,528,0:14,1,1
 Gamepad (Analogic),6,529,0:23,1
 Text Box,300,640,0:12,5,4,https://lcgamboa.github.io/picsimlab_examples/board_Arduino_Uno.html#board_Arduino_Uno_atmega328p_lode_runner%Examplesource info
+Text Box,-1,735,0:12,5,8, %Use the keys j, k, l and i to control the player.
