@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2010  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2010  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -32,10 +32,10 @@ void adc_init(void)
 
 	ADCON1= 0x04;
                         		// CONFIGURA CONVERSOR A/D
-					// RA0, RA1 E RA3 COMO ANALÓGICO
+					// RA0, RA1 E RA3 COMO ANALÃ“GICO
 					// RA2, RA4 E RA5 COMO I/O DIGITAL
 					// PORTE COMO I/O DIGITAL
-					// JUSTIFICADO À ESQUERDA
+					// JUSTIFICADO Ã€ ESQUERDA
 					// 8 BITS EM ADRESH E 2 BITS EM ADRESL
 					// Vref+ = VDD (+5V)
 					// Vref- = GND ( 0V)
@@ -43,7 +43,7 @@ void adc_init(void)
 	ADCON0=0x49;            	// CONFIGURA CONVERSOR A/D
 					// VELOCIDADE -> Fosc/8
 					// CANAL 1
-					// MÓDULO LIGADO
+					// MÃ“DULO LIGADO
 
 }
 

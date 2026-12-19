@@ -35,7 +35,7 @@ void loop() {
 
     lcd_cmd(L_L2 + 8);
     lcd_str("T=");
-    // Vout = 10mV/°C + 500mV
+    // Vout = 10mV/Â°C + 500mV
     value = ((value * 175l / 1023) - 50);
 
     if (value >= 0) {

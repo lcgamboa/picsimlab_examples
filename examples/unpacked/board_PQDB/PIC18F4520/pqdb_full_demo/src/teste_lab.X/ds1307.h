@@ -1,12 +1,12 @@
 #ifndef DS1307RTC_h
 #define DS1307RTC_h
 
-//endereço do dispositivo, deslocado por causa do bit de RW
+//endereÃ§o do dispositivo, deslocado por causa do bit de RW
 #define DS1307_CTRL_ID (0x68<<1)
 #define I2C_WRITE 0
 #define I2C_READ  1
 
-//definição dos endereços
+//definiÃ§Ã£o dos endereÃ§os
 #define SEC     0
 #define MIN     1
 #define HOUR    2
@@ -15,7 +15,7 @@
 #define MONTH   5
 #define YEAR    6
 
-	//funções do DS1307
+	//funÃ§Ãµes do DS1307
 	void dsInit(void);
 	void dsStartClock(void);
 	void dsStopClock(void);
@@ -24,7 +24,7 @@
 	void dsWriteData(unsigned char value, int address);
 	int dsReadData(int address);
 
-//funções de leitura/escrita simplificadas
+//funÃ§Ãµes de leitura/escrita simplificadas
 #define getSeconds()  (bcd2dec(dsReadData(SEC)& 0x7f))
 #define getMinutes()  (bcd2dec(dsReadData(MIN)& 0x7f))
 #define getHours()    (bcd2dec(dsReadData(HOUR)& 0x5f))

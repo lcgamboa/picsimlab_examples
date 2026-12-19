@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2015  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2015  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -30,7 +30,7 @@
 void adc_init(void)
 {
 #if defined (_16F1939) 
-    // cofuguration de base à écrire
+    // cofuguration de base Ã  Ã©crire
     // GO_nDONE stop; ADON enabled; CHS AN0; 
     ADCON0 = 0x01;
     // ADFM left; ADNREF VSS; ADPREF VDD; ADCS FOSC/4; 
@@ -54,7 +54,7 @@ void adc_init(void)
 unsigned int adc_amostra(unsigned char canal)
 {
 
-#if defined(_18F4620) || defined(_18F4550) || defined(_16F1939))
+#if defined(_18F4620) || defined(_18F4550) || defined(_16F1939)
     switch(canal)
     {
       case 0: 

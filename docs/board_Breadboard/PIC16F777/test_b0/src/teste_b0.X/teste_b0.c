@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2020  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2020  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -163,7 +163,7 @@ void main()
   }
    lcd_cmd(L_NCR);
 
-  lcd_cmd(0x40);//endereço
+  lcd_cmd(0x40);//endereÃ§o
 
   lcd_dat(0x11);
   lcd_dat(0x19);
@@ -490,7 +490,7 @@ void main()
 
 //timer0 temporizador
 #if defined (_16F1939) || defined (_16F1789)|| defined (_16F1788)
-    // cofuguration de base à écrire
+    // cofuguration de base Ã  Ã©crire
  OPTION_REGbits.TMR0CS=0;
  OPTION_REGbits.PSA=0;
  OPTION_REGbits.PS0=0;
@@ -731,7 +731,7 @@ void main()
 //----------------------------------------------------------------------------
 // High priority interrupt routine
 
-void  void __interrupt(high_priority) isrh()
+void __interrupt(high_priority) isrh()
 {
   cnt--; 
   if(!cnt)
@@ -755,7 +755,7 @@ void  void __interrupt(high_priority) isrh()
 
 #if defined(_16F877A) || defined(_16F777) || defined(_16F1939)  
 #else
-void  void __interrupt(low_priority) isrl()
+void __interrupt(low_priority) isrl()
 {
      asm("NOP");
 }

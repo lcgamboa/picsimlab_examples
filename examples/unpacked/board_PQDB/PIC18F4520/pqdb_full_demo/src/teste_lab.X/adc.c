@@ -5,7 +5,7 @@
 //            Biblioteca do conversor AD para o PIC18F4520
 //   Autor:   Rodrigo Maximiano Antunes de Almeida
 //            rodrigomax at unifei.edu.br
-//   LicenÁa: GNU GPL 2
+//   Licen√ßa: GNU GPL 2
 // -----------------------------------------------------------------------
 //   This program is free software; you can redistribute it and/or modify
 //   it under the terms of the GNU General Public License as published by
@@ -23,15 +23,15 @@
 #include "bits.h"
 
 void adcInit(void) {
-    //AN0-A0, AN1-A1 e AN2-A2 s„o analÛgicos e entradas
+    //AN0-A0, AN1-A1 e AN2-A2 s√£o anal√≥gicos e entradas
     pinMode(PIN_A0, INPUT);
     pinMode(PIN_A1, INPUT);
     pinMode(PIN_A2, INPUT);
 
     bitSet(ADCON0, 0); //liga ADC
-    //config an0-2 como analÛgico
-    ADCON1 = 0b00001100; //AN0,AN1 e AN2 s„o analogicos, a referencia È baseada na fonte
-    ADCON2 = 0b10101010; //FOSC /32, 12 TAD, Alinhamento ‡ direita e tempo de conv = 12 TAD
+    //config an0-2 como anal√≥gico
+    ADCON1 = 0b00001100; //AN0,AN1 e AN2 s√£o analogicos, a referencia √© baseada na fonte
+    ADCON2 = 0b10101010; //FOSC /32, 12 TAD, Alinhamento √† direita e tempo de conv = 12 TAD
     
 }
 
@@ -44,7 +44,7 @@ int adcRead(unsigned int channel) {
     
     ADCON0 |= 0b00000010; //inicia conversao
 
-    while (bitTst(ADCON0, 1)); // espera terminar a convers„o;
+    while (bitTst(ADCON0, 1)); // espera terminar a convers√£o;
 
     ADvalor = ADRESH; // le o resultado
     ADvalor <<= 8;

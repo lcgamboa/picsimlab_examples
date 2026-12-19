@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="65">
+  <logicalFolder name="root" displayName="root" projectFiles="true">
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+      <itemPath>adc.h</itemPath>
+      <itemPath>bits.h</itemPath>
+      <itemPath>config.h</itemPath>
+      <itemPath>ds1307.h</itemPath>
+      <itemPath>i2c.h</itemPath>
+      <itemPath>io.h</itemPath>
+      <itemPath>keypad.h</itemPath>
+      <itemPath>lcd.h</itemPath>
+      <itemPath>pwm.h</itemPath>
+      <itemPath>rgb.h</itemPath>
+      <itemPath>serial.h</itemPath>
+      <itemPath>so.h</itemPath>
+      <itemPath>ssd.h</itemPath>
+      <itemPath>timer.h</itemPath>
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="true">
+      <itemPath>Makefile</itemPath>
+    </logicalFolder>
+    <logicalFolder name="LinkerScript"
+                   displayName="Linker Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <itemPath>adc.c</itemPath>
+      <itemPath>ds1307.c</itemPath>
+      <itemPath>i2c.c</itemPath>
+      <itemPath>io.c</itemPath>
+      <itemPath>keypad.c</itemPath>
+      <itemPath>lcd.c</itemPath>
+      <itemPath>main.c</itemPath>
+      <itemPath>pwm.c</itemPath>
+      <itemPath>rgb.c</itemPath>
+      <itemPath>serial.c</itemPath>
+      <itemPath>so.c</itemPath>
+      <itemPath>ssd.c</itemPath>
+      <itemPath>timer.c</itemPath>
+    </logicalFolder>
+    <itemPath>README.md</itemPath>
+  </logicalFolder>
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="default" type="2">
+      <toolsSet>
+        <developmentServer>localhost</developmentServer>
+        <targetDevice>PIC18F4520</targetDevice>
+        <targetHeader></targetHeader>
+        <targetPluginBoard></targetPluginBoard>
+        <platformTool></platformTool>
+        <languageToolchain>XC8</languageToolchain>
+        <languageToolchainVersion></languageToolchainVersion>
+        <platform>2</platform>
+      </toolsSet>
+      <packs>
+        <pack name="PIC18Fxxxx_DFP" vendor="Microchip" version="1.6.159"/>
+      </packs>
+      <ScriptingSettings>
+      </ScriptingSettings>
+      <compileType>
+        <linkerTool>
+          <linkerLibItems>
+          </linkerLibItems>
+        </linkerTool>
+        <archiverTool>
+        </archiverTool>
+        <loading>
+          <useAlternateLoadableFile>false</useAlternateLoadableFile>
+          <parseOnProdLoad>false</parseOnProdLoad>
+          <alternateLoadableFile></alternateLoadableFile>
+        </loading>
+        <subordinates>
+        </subordinates>
+      </compileType>
+      <makeCustomizationType>
+        <makeCustomizationPreStepEnabled>false</makeCustomizationPreStepEnabled>
+        <makeUseCleanTarget>false</makeUseCleanTarget>
+        <makeCustomizationPreStep></makeCustomizationPreStep>
+        <makeCustomizationPostStepEnabled>false</makeCustomizationPostStepEnabled>
+        <makeCustomizationPostStep></makeCustomizationPostStep>
+        <makeCustomizationPutChecksumInUserID>false</makeCustomizationPutChecksumInUserID>
+        <makeCustomizationEnableLongLines>false</makeCustomizationEnableLongLines>
+        <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
+      </makeCustomizationType>
+      <HI-TECH-COMP>
+        <property key="extra-include-directories" value=""/>
+      </HI-TECH-COMP>
+      <XC8-config-global>
+        <property key="stack-type" value="compiled"/>
+      </XC8-config-global>
+    </conf>
+  </confs>
+</configurationDescriptor>

@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2011  Luis Claudio Gamb�a Lopes
+   Copyright (c) : 2011  Luis Claudio Gambôa Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -59,7 +59,7 @@ void interrupt()
   {
 //executada a cada 1 segundo
      TMR1ON_bit=0;
-     t1cont=(((unsigned int)TMR1H<<8)|(TMR1L))/7; //ventilador com 7 p�s
+     t1cont=(((unsigned int)TMR1H<<8)|(TMR1L))/7; //ventilador com 7 pï¿½s
      cnt=125; 
      TMR1H=0;
      TMR1L=0;
@@ -100,7 +100,7 @@ void main()
   lcd_cmd(_LCD_FIRST_ROW);
   Lcd_Out_Cp("   Teste LCD");
 
-  lcd_cmd(0x40);//endere�o
+  lcd_cmd(0x40);//endereço
 
   Lcd_Chr_Cp(0x11);
   Lcd_Chr_Cp(0x19);

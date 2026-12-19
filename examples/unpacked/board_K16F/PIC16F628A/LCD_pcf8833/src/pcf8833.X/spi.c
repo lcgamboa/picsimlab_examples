@@ -48,7 +48,7 @@
 
 #define spi_clk   RB7   // pino de clock
 #define spi_dta   RB6   // pino de dados
-#define spi_cs    RB5   // pino de seleção
+#define spi_cs    RB5   // pino de seleÃ§Ã£o
 #define spi_reset RB4   // pino de reset
 
 

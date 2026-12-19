@@ -51,7 +51,7 @@ main(void) {
 
 #if !defined(_18F46J50) && !defined(_18F67J94) && !defined(_16F886)  && !defined(_18F4580)  && !defined(_18F26K80) && !defined(_18F67J60)
     ANSELA = 0x00; //all digital
-#else
+#elif !defined(_18F67J94)
     ADCON1 = 0x0F;
 #endif
 

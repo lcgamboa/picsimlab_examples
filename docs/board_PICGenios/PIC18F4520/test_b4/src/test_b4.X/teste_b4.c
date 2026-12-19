@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2022  Luis Claudio Gamb�a Lopes
+   Copyright (c) : 2022  Luis Claudio Gambôa Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -180,7 +180,7 @@ void __interrupt(high_priority) isrh() {
     cnt--;
     if (!cnt) {
         //executada a cada 1 segundo
-        t1cont = (((unsigned int) TMR1H << 8) | (TMR1L)) / 7; //ventilador com 7 p�s
+        t1cont = (((unsigned int) TMR1H << 8) | (TMR1L)) / 7; //ventilador com 7 pï¿½s
         cnt = 125;
         TMR1H = 0;
         TMR1L = 0;

@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2015  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2015  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -25,7 +25,35 @@
 
 /* ----------------------------------------------------------------------- */
 
+#if defined(_16F84A)
+#include "config_84A.h"
+#else
 #include "config_628A.h"
+#endif
+
+#if defined(_16F84A)
+#define MSG_TEST_LCD     "LCD"
+#define MSG_TEST_LEDS    "LED"
+#define MSG_TEST_TEC     "TEC"
+#define MSG_TEST_EEPROM  "E2"
+#define MSG_TESTAR       "?"
+#define MSG_OK           "OK"
+#define MSG_ERRO         "ERR"
+#define MSG_TEST_RTC     "RTC"
+#define MSG_TEST_FIM     "FIM"
+#define MSG_PRESS_RST    "RST"
+#else
+#define MSG_TEST_LCD     "Teste LCD"
+#define MSG_TEST_LEDS    "Teste LEDs"
+#define MSG_TEST_TEC     "Teste Teclado"
+#define MSG_TEST_EEPROM  "Teste EEPROM EXT"
+#define MSG_TESTAR       "Testar (1/0) ?"
+#define MSG_OK           "     OK"
+#define MSG_ERRO         "     ERRO"
+#define MSG_TEST_RTC     "Teste RTC"
+#define MSG_TEST_FIM     "Fim"
+#define MSG_PRESS_RST    "Pressione RST"
+#endif
 
 #include "atraso.h"
 #include "lcd.h"
@@ -39,7 +67,9 @@
 void main() {
   unsigned char i,tmp;
 
+#if !defined(_16F84A)
   CMCON=0x07; 
+#endif
   TRISA=0x30;
   TRISB=0xE7;
   
@@ -50,7 +80,9 @@ void main() {
 
   i2c_init();
   
+#if !defined(_16F84A)
   serial_init();
+#endif
 
 //teste lcd
   lcd_cmd(L_CLR); 
@@ -68,7 +100,7 @@ void main() {
   atraso_ms(200);
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1+3);
-  lcd_str("Teste LCD");
+  lcd_str(MSG_TEST_LCD);
   
   for(i=32;i<128;i++)
   {
@@ -80,7 +112,7 @@ void main() {
   atraso_ms(100);
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1+3);
-  lcd_str("Teste LCD");
+  lcd_str(MSG_TEST_LCD);
   lcd_cmd(L_L2+7);
   lcd_str("Ok");
   atraso_ms(500);
@@ -88,7 +120,7 @@ void main() {
 //teste LEDS
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1+1);
-  lcd_str("Teste LEDs");
+  lcd_str(MSG_TEST_LEDS);
  
 for(i=0;i<4;i++)
   {
@@ -107,7 +139,7 @@ for(i=0;i<4;i++)
 //teste Teclado
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1+2);
-  lcd_str("Teste Teclado");
+  lcd_str(MSG_TEST_TEC);
 
   lcd_cmd(L_L2+1);
 
@@ -121,10 +153,10 @@ for(i=0;i<4;i++)
 //teste EEPROM EXT
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1);
-  lcd_str("Teste EEPROM EXT");
+  lcd_str(MSG_TEST_EEPROM);
 // testar ? 
   lcd_cmd(L_L2);
-  lcd_str("Testar (1/0) ?");
+  lcd_str(MSG_TESTAR);
  
   if(tc_tecla(0) == 1)
   {
@@ -139,12 +171,12 @@ for(i=0;i<4;i++)
 
     lcd_cmd(L_CLR);
     lcd_cmd(L_L1);
-    lcd_str("Teste EEPROM EXT");
+    lcd_str(MSG_TEST_EEPROM);
     lcd_cmd(L_L2);
     if(i == 0x5A) 
-      lcd_str("     OK");
+      lcd_str(MSG_OK);
     else
-      lcd_str("     ERRO");
+      lcd_str(MSG_ERRO);
 
     atraso_ms(1000);
   }
@@ -153,7 +185,7 @@ for(i=0;i<4;i++)
 //teste RTC
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1);
-  lcd_str("Teste RTC");
+  lcd_str(MSG_TEST_RTC);
   
 //ajuste  rtc_w();
 
@@ -172,6 +204,7 @@ for(i=0;i<4;i++)
   }
 
    
+#if !defined(_16F84A)
    //teste serial
    
  //teste EEPROM EXT
@@ -180,7 +213,7 @@ for(i=0;i<4;i++)
   lcd_str("Teste Serial");
 // testar ? 
   lcd_cmd(L_L2);
-  lcd_str("Testar (1/0) ?");
+  lcd_str(MSG_TESTAR);
   if(tc_tecla(0) == 1)
   {  
   lcd_cmd(L_CLR);
@@ -234,14 +267,18 @@ for(i=0;i<4;i++)
   atraso_ms(100);
   }
 
+#endif
+
 //fim teste 
   lcd_cmd(L_CLR);
   lcd_cmd(L_L1+4);
-  lcd_str("Fim");
+  lcd_str(MSG_TEST_FIM);
   lcd_cmd(L_L2+1);
-  lcd_str("Pressione RST");
+  lcd_str(MSG_PRESS_RST);
 
+#if !defined(_16F84A)
   serial_tx_str("\r\n FIM!\r\n");  
+#endif
 
   while(1);
 

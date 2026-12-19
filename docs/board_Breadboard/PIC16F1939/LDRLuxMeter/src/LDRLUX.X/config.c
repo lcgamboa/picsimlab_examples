@@ -51,6 +51,11 @@ void main()
     
 #if defined(_16F887)    
     ANSEL=0x07;  
+#elif defined(_16F1939)
+    ANSELA=0x01; // RA0/AN0 analog
+    ANSELB=0x00;
+    ANSELD=0x00; // PORTD digital (LCD data)
+    ANSELE=0x00; // PORTE digital (LCD control)
 #endif  
 
     adc_init();

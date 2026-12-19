@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2015-2017  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2015-2017  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -37,10 +37,10 @@
 
    //desliga PWM
      CCP1CON=0x00;//CCP disabled
-     //TRISCbits.TRISC2=1; //desliga saídas PWM
+     //TRISCbits.TRISC2=1; //desliga saÃ­das PWM
 
 
-     PORTCbits.RC2=0; //deliga saídas PWM
+     PORTCbits.RC2=0; //deliga saÃ­das PWM
 
      CCPR1L=0;//ou 255?
 
@@ -79,7 +79,7 @@
   void PWM1_Start(void)
   {
 
-      TRISCbits.TRISC2=0; //liga saídas PWM
+      TRISCbits.TRISC2=0; //liga saÃ­das PWM
 
       CCP1CON=0x0C; 
 

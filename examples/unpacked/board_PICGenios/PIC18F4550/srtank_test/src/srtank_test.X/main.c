@@ -8,15 +8,15 @@
 #define _AQUE 0x02
 #define _RESF 0x03
 #define _AGIT 0x04
-//saídas digitais
+//saÃ­das digitais
 #define _BALT 0x10
 #define _BBAI 0x11
 #define _TMIN 0x12
 #define _TMAX 0x13
-//entradas analógicas
+//entradas analÃ³gicas
 #define _ATMI 0x20
 #define _ATMA 0x21
-//saídas analógicas
+//saÃ­das analÃ³gicas
 #define _VOLU 0x30
 #define _TEMP 0x31
 
@@ -41,7 +41,7 @@ void setup(void) {
         delay(1);
     }
     
-    Serial_write(0xFF); //sincroniza comunicação
+    Serial_write(0xFF); //sincroniza comunicaÃ§Ã£o
     Serial_write(0xFF);
     Serial_write(0xFF);
 

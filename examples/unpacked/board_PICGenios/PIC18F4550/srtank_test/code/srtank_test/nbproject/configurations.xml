@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="65">
+  <logicalFolder name="root" displayName="root" projectFiles="true">
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+      <itemPath>bibliotecas.X/adc.h</itemPath>
+      <itemPath>bibliotecas.X/config.h</itemPath>
+      <itemPath>bibliotecas.X/delay.h</itemPath>
+      <itemPath>bibliotecas.X/display7s.h</itemPath>
+      <itemPath>bibliotecas.X/eeprom.h</itemPath>
+      <itemPath>bibliotecas.X/eeprom_ext.h</itemPath>
+      <itemPath>bibliotecas.X/i2c.h</itemPath>
+      <itemPath>bibliotecas.X/itoa.h</itemPath>
+      <itemPath>bibliotecas.X/lcd.h</itemPath>
+      <itemPath>bibliotecas.X/pwm.h</itemPath>
+      <itemPath>bibliotecas.X/rtc.h</itemPath>
+      <itemPath>bibliotecas.X/serial.h</itemPath>
+      <itemPath>bibliotecas.X/teclado.h</itemPath>
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="true">
+      <itemPath>Makefile</itemPath>
+    </logicalFolder>
+    <logicalFolder name="LinkerScript"
+                   displayName="Linker Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <itemPath>bibliotecas.X/adc.c</itemPath>
+      <itemPath>bibliotecas.X/config.c</itemPath>
+      <itemPath>bibliotecas.X/delay.c</itemPath>
+      <itemPath>bibliotecas.X/display7s.c</itemPath>
+      <itemPath>bibliotecas.X/eeprom.c</itemPath>
+      <itemPath>bibliotecas.X/eeprom_ext.c</itemPath>
+      <itemPath>bibliotecas.X/i2c.c</itemPath>
+      <itemPath>bibliotecas.X/itoa.c</itemPath>
+      <itemPath>bibliotecas.X/lcd.c</itemPath>
+      <itemPath>bibliotecas.X/pwm.c</itemPath>
+      <itemPath>bibliotecas.X/rtc_r.c</itemPath>
+      <itemPath>bibliotecas.X/serial.c</itemPath>
+      <itemPath>bibliotecas.X/teclado.c</itemPath>
+      <itemPath>main.c</itemPath>
+    </logicalFolder>
+    <itemPath>README.md</itemPath>
+  </logicalFolder>
+  <sourceRootList>
+    <Elem>bibliotecas.X</Elem>
+  </sourceRootList>
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="default" type="2">
+      <toolsSet>
+        <developmentServer>localhost</developmentServer>
+        <targetDevice>PIC18F4550</targetDevice>
+        <targetHeader></targetHeader>
+        <targetPluginBoard></targetPluginBoard>
+        <platformTool></platformTool>
+        <languageToolchain>XC8</languageToolchain>
+        <languageToolchainVersion></languageToolchainVersion>
+        <platform>2</platform>
+      </toolsSet>
+      <packs>
+        <pack name="PIC18Fxxxx_DFP" vendor="Microchip" version="1.6.159"/>
+      </packs>
+      <ScriptingSettings>
+      </ScriptingSettings>
+      <compileType>
+        <linkerTool>
+          <linkerLibItems>
+          </linkerLibItems>
+        </linkerTool>
+        <archiverTool>
+        </archiverTool>
+        <loading>
+          <useAlternateLoadableFile>false</useAlternateLoadableFile>
+          <parseOnProdLoad>false</parseOnProdLoad>
+          <alternateLoadableFile></alternateLoadableFile>
+        </loading>
+        <subordinates>
+        </subordinates>
+      </compileType>
+      <makeCustomizationType>
+        <makeCustomizationPreStepEnabled>false</makeCustomizationPreStepEnabled>
+        <makeUseCleanTarget>false</makeUseCleanTarget>
+        <makeCustomizationPreStep></makeCustomizationPreStep>
+        <makeCustomizationPostStepEnabled>false</makeCustomizationPostStepEnabled>
+        <makeCustomizationPostStep></makeCustomizationPostStep>
+        <makeCustomizationPutChecksumInUserID>false</makeCustomizationPutChecksumInUserID>
+        <makeCustomizationEnableLongLines>false</makeCustomizationEnableLongLines>
+        <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
+      </makeCustomizationType>
+      <HI-TECH-COMP>
+        <property key="extra-include-directories" value="bibliotecas.X"/>
+      </HI-TECH-COMP>
+      <XC8-config-global>
+        <property key="stack-type" value="compiled"/>
+      </XC8-config-global>
+    </conf>
+  </confs>
+</configurationDescriptor>

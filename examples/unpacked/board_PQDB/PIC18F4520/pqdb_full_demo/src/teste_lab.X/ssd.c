@@ -5,7 +5,7 @@
 //            Biblioteca de controle dos displays de 7 segmentos
 //   Autor:   Rodrigo Maximiano Antunes de Almeida
 //            rodrigomax at unifei.edu.br
-//   LicenÁa: GNU GPL 2
+//   Licen√ßa: GNU GPL 2
 // -----------------------------------------------------------------------
 //   This program is free software; you can redistribute it and/or modify
 //   it under the terms of the GNU General Public License as published by
@@ -24,9 +24,9 @@
 
 //#define DATA  PORTD
 
-//vetor para armazenar a convers„o do display
+//vetor para armazenar a convers√£o do display
 static const char valor[] = {0xD7, 0x11, 0xCD, 0x5D, 0x1B, 0x5E, 0xDE, 0x15, 0xDF, 0x5F, 0x9F, 0xDA, 0xC6, 0xD9, 0xCE, 0x8E};
-//armazena qual È o display disponivel
+//armazena qual √© o display disponivel
 static char display;
 //armazena o valor a ser enviado ao display
 static char v0, v1, v2, v3;
@@ -93,7 +93,7 @@ void ssdUpdate(void) {
 }
 
 void ssdInit(void) {
-    //configuraÁ„o dos pinos de controle
+    //configura√ß√£o dos pinos de controle
     pinMode(DISP_1_PIN, OUTPUT);
     pinMode(DISP_2_PIN, OUTPUT);
     pinMode(DISP_3_PIN, OUTPUT);

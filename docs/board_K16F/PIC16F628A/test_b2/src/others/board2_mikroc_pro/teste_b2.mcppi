@@ -38,13 +38,13 @@ Path0=C:\Arquivos de programas\Mikroelektronika\mikroC PRO for PIC\defs\
 Path1=C:\Arquivos de programas\Mikroelektronika\mikroC PRO for PIC\Uses\P16\
 Path2=Y:\projetos\picsim\lab\share\examples\b2_mikroc_pro\
 Path3=C:\Documents and Settings\gamboa.PROF-02\Desktop\matlab\mikroc\b2\
-Path4=Y:\¡rea de Trabalho\matlab\mikroc\b2\
+Path4=Y:\√Årea de Trabalho\matlab\mikroc\b2\
 Path5=E:\mikroc\b2\
 [HEADER_PATH]
 Count=3
 Path0=E:\mikroc\b2\
 Path1=C:\Documents and Settings\gamboa.PROF-02\Desktop\matlab\mikroc\b2\
-Path2=Y:\¡rea de Trabalho\matlab\mikroc\b2\software_i2c\
+Path2=Y:\√Årea de Trabalho\matlab\mikroc\b2\software_i2c\
 [HEADERS]
 Count=0
 [PLDS]

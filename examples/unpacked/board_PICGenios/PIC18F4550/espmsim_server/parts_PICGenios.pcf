@@ -11,4 +11,4 @@ osc_cfg,132,671,0:0.200000,-0.500000,1,1,2.500000,1,2,5,7,6
 osc_ch1,0,0,0:2.000000,1.000000,1,#FF0000,0,16  RC1
 osc_ch2,0,0,0:2.000000,-5.000000,1,#00FF00,0,17  RC2
 Text Box,222,22,0:12,5,4,https://lcgamboa.github.io/picsimlab_examples/board_PICGenios.html#board_PICGenios_PIC18F4550_espmsim_server%Examplesource info
-Text Box,29,96,0:12,4,6,http://127.0.0.1:2000%Open the esp8266 modem simulator in tools menu and connect the serial  (or a real esp8266 connected in a real serial port). To use the serial port, first configure the com0com or tty0tty as  described in t
+Text Box,29,96,0:12,4,6,http://127.0.0.1:2000%Open the esp8266 modem simulator in tools menu and connect the serial  (or a real esp8266 connected in a real serial port). To use the serial port, first configure the com0com or tty0tty as  described in t

@@ -59,7 +59,7 @@
       <itemPath>lib/sw_i2c.c</itemPath>
     </logicalFolder>
     <itemPath>main.c</itemPath>
-    <itemPath>README</itemPath>
+    <itemPath>README.md</itemPath>
   </logicalFolder>
   <sourceRootList>
     <Elem>lib</Elem>

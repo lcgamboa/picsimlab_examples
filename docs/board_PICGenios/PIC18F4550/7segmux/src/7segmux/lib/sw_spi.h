@@ -4,7 +4,7 @@
 
  #define spi_clk   RC3   // pino de clock
  #define spi_dta   RC5   // pino de dados
- //#define spi_cs    RC2   // pino de seleção
+ //#define spi_cs    RC2   // pino de seleÃ§Ã£o
  #define spi_reset RC1   // pino de reset
 
  #define CLK0 spi_clk=0;

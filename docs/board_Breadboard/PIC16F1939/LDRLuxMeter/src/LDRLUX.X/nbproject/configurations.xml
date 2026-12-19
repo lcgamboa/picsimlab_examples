@@ -7,6 +7,7 @@
       <itemPath>eeprom.h</itemPath>
       <itemPath>eeprom_ext.h</itemPath>
       <itemPath>itoa.h</itemPath>
+      <itemPath>lux_table.h</itemPath>
       <itemPath>lcd.h</itemPath>
       <itemPath>serial.h</itemPath>
       <itemPath>rtc.h</itemPath>

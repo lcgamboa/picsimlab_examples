@@ -5,7 +5,7 @@
 #define	IO_H
 
 
-//usar macros aumenta muito a velocidade na vers„o free do compilador xc8
+//usar macros aumenta muito a velocidade na vers√£o free do compilador xc8
 #define USE_MACRO
 
 #ifdef USE_MACRO

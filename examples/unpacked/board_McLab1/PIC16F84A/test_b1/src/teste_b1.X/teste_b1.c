@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2015  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2015  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -27,7 +27,13 @@
 
 // PIC16F628A Configuration Bit Settings
 
+#if defined(_16F84A)
+#include "config_84A.h"
+#elif defined(_16F648A)
+#include "config_648A.h"
+#else
 #include "config_628A.h"
+#endif
 
 #include "atraso.h"
 #include "display7s.h"
@@ -43,7 +49,9 @@ void main() {
   unsigned char tmp;
   unsigned char i;
 
+#if defined(_16F628A) || defined(_16F648A)
   CMCON=0x07;
+#endif
   TRISA=0xFE;
   TRISB=0X00;
 

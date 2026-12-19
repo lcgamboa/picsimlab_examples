@@ -128,7 +128,7 @@ void setup(void) {
 
     delay(1000);
     serial_tx_str("AT+RST\r\n");
-    //lê messagem reset
+    //lÃª messagem reset
     serial_rx_str(linha, 1024, 2000);
     processa_cmd(linha, "ready\r\n");
 

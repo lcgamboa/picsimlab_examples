@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2015  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2015  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -26,6 +26,31 @@
 #include <xc.h>
 #include"serial.h"
 #include"atraso.h"
+
+#if defined(_16F84A)
+
+/* PIC16F84A has no hardware USART */
+void serial_init(void)
+{
+}
+
+void serial_tx(unsigned char val)
+{
+  (void)val;
+}
+
+void serial_tx_str(const char* val)
+{
+  (void)val;
+}
+
+unsigned char serial_rx(unsigned int timeout)
+{
+  (void)timeout;
+  return 0xA5;
+}
+
+#else
 
 void serial_init(void)
 {
@@ -83,3 +108,5 @@ unsigned char serial_rx(unsigned int timeout)
   else
     return 0xA5;
 }
+
+#endif /* _16F84A */

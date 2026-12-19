@@ -1,7 +1,7 @@
 version,0,0,0:0.9.3
 scale,0,0,0:1.000000
 position,555,19,514:479
-boardp,0,19,547:261
+boardp,0,19,540:185
 spare_on,0,0,0:1
 osc_on,0,0,0:0
 useAlias,0,0,0:0
@@ -11,5 +11,5 @@ osc_cfg,912,160,0:0.100000,0.000000,1,1,2.500000,1,2,0,0,0
 osc_ch1,0,0,0:2.000000,0.000000,1,#FF0000,0,2  PB3/3
 osc_ch2,0,0,0:2.000000,0.000000,1,#00FF00,0,3  PB4/5
 LCD pcd8544,20,15,0:8,5,3,6,2
-LM35 (Temperature),294,17,0:7,151
+LM35 (Temperature),294,17,0:7,142
 Text Box,344,299,0:12,5,4,https://lcgamboa.github.io/picsimlab_examples/board_Franzininho_DIY.html#board_Franzininho_DIY_attiny85_Termometro%Examplesource info

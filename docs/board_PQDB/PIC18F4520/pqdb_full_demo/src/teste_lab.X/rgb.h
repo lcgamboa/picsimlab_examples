@@ -4,12 +4,12 @@
 //todos desligados
 #define OFF    0
 
-//cores prim·rias
+//cores prim√°rias
 #define RED    1
 #define GREEN  2
 #define BLUE   4
 
-//cores secund·rias
+//cores secund√°rias
 #define YELLOW (RED+GREEN)
 #define CYAN   (GREEN+BLUE)
 #define PURPLE (RED+BLUE)

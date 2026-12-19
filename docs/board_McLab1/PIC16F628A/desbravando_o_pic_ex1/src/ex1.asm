@@ -1,73 +1,72 @@
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                       BOT√O E LED - EX1                         *
+;*                       BOT√ÉO E LED - EX1                         *
 ;*                       DESBRAVANDO O PIC                         *
 ;*       DESENVOLVIDO PELA MOSAICO ENGENHARIA E CONSULTORIA        *
-;*      VERS√O: 1.0                             DATA: 10/10/01     *
+;*      VERS√ÉO: 1.0                             DATA: 10/10/01     *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                      DESCRI«√O DO ARQUIVO                       *
+;*                      DESCRI√á√ÉO DO ARQUIVO                       *
 ;*-----------------------------------------------------------------*
 ;*  SISTEMA MUITO SIMPLES PARA REPRESENTAR O ESTADO DE             *
-;*  UM BOT√O ATRAV…S DE UM LED.                                    *
+;*  UM BOT√ÉO ATRAV√âS DE UM LED.                                    *
 ;*                                                                 *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                     ARQUIVOS DE DEFINI«’ES                      *
+;*                     ARQUIVOS DE DEFINI√á√ïES                      *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
-#INCLUDE <P16F628A.INC>		;ARQUIVO PADR√O MICROCHIP PARA 16F628A
-	__CONFIG  _BODEN_ON & _CP_OFF & _PWRTE_ON & _WDT_OFF & _LVP_OFF & _MCLRE_ON & _XT_OSC
+#include <xc.inc>
+#include <pic16f628a.inc>
+	config FOSC = XT, WDTE = OFF, PWRTE = ON, MCLRE = ON, BOREN = ON, LVP = OFF, CPD = OFF, CP = OFF
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                    PAGINA«√O DE MEM”RIA                         *
+;*                    PAGINA√á√ÉO DE MEM√ìRIA                         *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;DEFINI«√O DE COMANDOS DE USU¡RIO PARA ALTERA«√O DA P¡GINA DE MEM”RIA
+;DEFINI√á√ÉO DE COMANDOS DE USU√ÅRIO PARA ALTERA√á√ÉO DA P√ÅGINA DE MEM√ìRIA
 
-#DEFINE	BANK0	BCF STATUS,RP0	;SETA BANK 0 DE MEM”RIA
-#DEFINE	BANK1	BSF STATUS,RP0	;SETA BANK 1 DE MAM”RIA
+#define BANK0 BCF STATUS,5
+#define BANK1 BSF STATUS,5
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                         VARI¡VEIS                               *
+;*                         VARI√ÅVEIS                               *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-; DEFINI«√O DOS NOMES E ENDERE«OS DE TODAS AS VARI¡VEIS UTILIZADAS 
+; DEFINI√á√ÉO DOS NOMES E ENDERE√áOS DE TODAS AS VARI√ÅVEIS UTILIZADAS 
 ; PELO SISTEMA
 
-	CBLOCK	0x20		;ENDERE«O INICIAL DA MEM”RIA DE
-				;USU¡RIO
+				;USU√ÅRIO
 
-		W_TEMP		;REGISTRADORES TEMPOR¡RIOS PARA
-		STATUS_TEMP	;INTERRUP«’ES
-				;ESTAS VARI¡VEIS NEM SER√O UTI-
+W_TEMP EQU 0x20 ;REGISTRADORES TEMPOR√ÅRIOS PARA
+STATUS_TEMP EQU 0x21 ;INTERRUP√á√ïES
+				;ESTAS VARI√ÅVEIS NEM SER√ÉO UTI-
 				;LIZADAS
-	ENDC			;FIM DO BLOCO DE MEM”RIA		
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 ;*                        FLAGS INTERNOS                           *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-; DEFINI«√O DE TODOS OS FLAGS UTILIZADOS PELO SISTEMA
+; DEFINI√á√ÉO DE TODOS OS FLAGS UTILIZADOS PELO SISTEMA
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 ;*                         CONSTANTES                              *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-; DEFINI«√O DE TODAS AS CONSTANTES UTILIZADAS PELO SISTEMA
+; DEFINI√á√ÉO DE TODAS AS CONSTANTES UTILIZADAS PELO SISTEMA
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 ;*                           ENTRADAS                              *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-; DEFINI«√O DE TODOS OS PINOS QUE SER√O UTILIZADOS COMO ENTRADA
-; RECOMENDAMOS TAMB…M COMENTAR O SIGNIFICADO DE SEUS ESTADOS (0 E 1)
+; DEFINI√á√ÉO DE TODOS OS PINOS QUE SER√ÉO UTILIZADOS COMO ENTRADA
+; RECOMENDAMOS TAMB√âM COMENTAR O SIGNIFICADO DE SEUS ESTADOS (0 E 1)
 
-#DEFINE	BOTAO	PORTA,2	;PORTA DO BOT√O
+#define BOTAO PORTA,2
 			; 0 -> PRESSIONADO
 			; 1 -> LIBERADO
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                           SAÕDAS                                *
+;*                           SA√çDAS                                *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-; DEFINI«√O DE TODOS OS PINOS QUE SER√O UTILIZADOS COMO SAÕDA
-; RECOMENDAMOS TAMB…M COMENTAR O SIGNIFICADO DE SEUS ESTADOS (0 E 1)
+; DEFINI√á√ÉO DE TODOS OS PINOS QUE SER√ÉO UTILIZADOS COMO SA√çDA
+; RECOMENDAMOS TAMB√âM COMENTAR O SIGNIFICADO DE SEUS ESTADOS (0 E 1)
 
-#DEFINE	LED	PORTB,0	;PORTA DO LED
+#define LED PORTB,0
 			; 0 -> APAGADO
 			; 1 -> ACESO
 
@@ -75,70 +74,70 @@
 ;*                       VETOR DE RESET                            *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
-	ORG	0x00	;ENDERE«O INICIAL DE PROCESSAMENTO
+	PSECT code,abs
+	ORG	0x00 ;ENDERE√áO INICIAL DE PROCESSAMENTO
 	GOTO	INICIO
 	
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                    INÕCIO DA INTERRUP«√O                        *
+;*                    IN√çCIO DA INTERRUP√á√ÉO                        *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-; AS INTERRUP«’ES N√O SER√O UTILIZADAS, POR ISSO PODEMOS SUBSTITUIR
+; AS INTERRUP√á√ïES N√ÉO SER√ÉO UTILIZADAS, POR ISSO PODEMOS SUBSTITUIR
 ; TODO O SISTEMA EXISTENTE NO ARQUIVO MODELO PELO APRESENTADO ABAIXO
-; ESTE SISTEMA N√O … OBRIGAT”RIO, MAS PODE EVITAR PROBLEMAS FUTUROS
+; ESTE SISTEMA N√ÉO √â OBRIGAT√ìRIO, MAS PODE EVITAR PROBLEMAS FUTUROS
 
-	ORG	0x04		;ENDERE«O INICIAL DA INTERRUP«√O
-	RETFIE			;RETORNA DA INTERRUP«√O
+	ORG	0x04 ;ENDERE√áO INICIAL DA INTERRUP√á√ÉO
+	RETFIE			 ;RETORNA DA INTERRUP√á√ÉO
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 ;*                     INICIO DO PROGRAMA                          *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 	
-INICIO
-	BANK0			;ALTERA PARA O BANCO 0
-	MOVLW	B'00000111'
-	MOVWF	CMCON		;DEFINE O MODO DE OPERA«√O DO COMPARADOR ANAL”GICO
+INICIO:
+	BANK0			 ;ALTERA PARA O BANCO 0
+	MOVLW	0b00000111
+	MOVWF	CMCON		 ;DEFINE O MODO DE OPERA√á√ÉO DO COMPARADOR ANAL√ìGICO
 
-	CLRF	PORTA		;LIMPA O PORTA
-	CLRF	PORTB		;LIMPA O PORTB
+	CLRF	PORTA		 ;LIMPA O PORTA
+	CLRF	PORTB		 ;LIMPA O PORTB
 
-	BANK1			;ALTERA PARA O BANCO 1
-	MOVLW	B'00000100'
-	MOVWF	TRISA		;DEFINE RA2 COMO ENTRADA E DEMAIS
-				;COMO SAÕDAS
-	MOVLW	B'00000000'
-	MOVWF	TRISB		;DEFINE TODO O PORTB COMO SAÕDA
-	MOVLW	B'10000000'
-	MOVWF	OPTION_REG	;PRESCALER 1:2 NO TMR0
+	BANK1			 ;ALTERA PARA O BANCO 1
+	MOVLW	0b00000100
+	MOVWF	TRISA		 ;DEFINE RA2 COMO ENTRADA E DEMAIS
+				;COMO SA√çDAS
+	MOVLW	0b00000000
+	MOVWF	TRISB		 ;DEFINE TODO O PORTB COMO SA√çDA
+	MOVLW	0b10000000
+	MOVWF	OPTION_REG	 ;PRESCALER 1:2 NO TMR0
 				;PULL-UPS DESABILITADOS
-				;AS DEMAIS CONFG. S√O IRRELEVANTES
-	MOVLW	B'00000000'
-	MOVWF	INTCON		;TODAS AS INTERRUP«’ES DESLIGADAS
-	BANK0			;RETORNA PARA O BANCO 0
+				;AS DEMAIS CONFG. S√ÉO IRRELEVANTES
+	MOVLW	0b00000000
+	MOVWF	INTCON		 ;TODAS AS INTERRUP√á√ïES DESLIGADAS
+	BANK0			 ;RETORNA PARA O BANCO 0
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-;*                     INICIALIZA«√O DAS VARI¡VEIS                 *
+;*                     INICIALIZA√á√ÉO DAS VARI√ÅVEIS                 *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 ;*                     ROTINA PRINCIPAL                            *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-MAIN
+MAIN:
 
-	BTFSC	BOTAO		;O BOT√O EST¡ PRESSIONADO?
-	GOTO	BOTAO_LIB	;N√O, ENT√O TRATA BOT√O LIBERADO
-	GOTO	BOTAO_PRES	;SIM, ENT√O TRATA BOT√O PRESSIONADO
+	BTFSC	BOTAO		 ;O BOT√ÉO EST√Å PRESSIONADO?
+	GOTO	BOTAO_LIB	 ;N√ÉO, ENT√ÉO TRATA BOT√ÉO LIBERADO
+	GOTO	BOTAO_PRES	 ;SIM, ENT√ÉO TRATA BOT√ÉO PRESSIONADO
 
-BOTAO_LIB
-	BCF	LED		;APAGA O LED
-	GOTO 	MAIN		;RETORNA AO LOOP PRINCIPAL
+BOTAO_LIB:
+	BCF	LED		 ;APAGA O LED
+	GOTO 	MAIN		 ;RETORNA AO LOOP PRINCIPAL
 
-BOTAO_PRES
-	BSF	LED		;ACENDE O LED
-	GOTO 	MAIN		;RETORNA AO LOOP PRINCIPAL
+BOTAO_PRES:
+	BSF	LED		 ;ACENDE O LED
+	GOTO 	MAIN		 ;RETORNA AO LOOP PRINCIPAL
 
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 ;*                       FIM DO PROGRAMA                           *
 ;* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 
-	END			;OBRIGAT”RIO
-
+	END

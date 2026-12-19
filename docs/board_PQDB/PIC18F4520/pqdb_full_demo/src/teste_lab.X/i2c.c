@@ -55,7 +55,7 @@ void clear_SDA(void) // Actively drive SDA signal low
 unsigned char started = 0; // global data
 
 void i2c_start(void) {
-    //se j· estiver iniciado, prepara para reenviar o bit de start
+    //se j√° estiver iniciado, prepara para reenviar o bit de start
     if (started) {
         read_SDA();
         I2C_delay();
@@ -64,7 +64,7 @@ void i2c_start(void) {
         I2C_delay();
     }
     if (read_SDA() == 0) {
-        //Houve problema de comunicaÁ„o
+        //Houve problema de comunica√ß√£o
     }
     // SCL is high, set SDA from 1 to 0.
     clear_SDA();
@@ -95,7 +95,7 @@ void i2c_write_bit(unsigned char bit) {
     I2C_delay();
     while (read_SCL() == 0); // Clock stretching
     if (bit && read_SDA() == 0) {
-        //Houve problema de comunicaÁ„o
+        //Houve problema de comunica√ß√£o
     }
     I2C_delay();
     clear_SCL();

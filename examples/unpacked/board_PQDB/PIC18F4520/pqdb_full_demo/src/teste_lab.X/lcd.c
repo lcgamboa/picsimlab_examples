@@ -80,31 +80,31 @@ void lcdString(char msg[]) {
 }
 
 void lcdNumber(int value) {
-    int i = 10000; //Máximo 99.999
+    int i = 10000; //MÃ¡ximo 99.999
     while (i > 0) {
         lcdChar((value / i) % 10 + 48);
         i /= 10;
     }
 }
-// Rotina de incialização
+// Rotina de incializaÃ§Ã£o
 
 void lcdInit() {
     pinMode(LCD_EN_PIN, OUTPUT);
     pinMode(LCD_RS_PIN, OUTPUT);
     soInit();
     delayMili(15);
-    // Comunicação começa em estado incerto
+    // ComunicaÃ§Ã£o comeÃ§a em estado incerto
     pushNibble(0x03, LOW);
     delayMili(5);
     pushNibble(0x03, LOW);
     delayMicro(160);
     pushNibble(0x03, LOW);
     delayMicro(160);
-    // Mudando comunicação para 4 bits
+    // Mudando comunicaÃ§Ã£o para 4 bits
     pushNibble(0x02, LOW);
     delayMili(10);
     // Configura o display
     lcdCommand(0x28); //8bits, 2 linhas, fonte: 5x8
     lcdCommand(0x08 + 0x04); //display on
-    lcdCommand(0x01); //limpar display, voltar p/ posição 0
+    lcdCommand(0x01); //limpar display, voltar p/ posiÃ§Ã£o 0
 }

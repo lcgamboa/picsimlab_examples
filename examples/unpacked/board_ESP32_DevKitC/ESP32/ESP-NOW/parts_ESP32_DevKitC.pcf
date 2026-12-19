@@ -1,7 +1,7 @@
 version,0,0,0:0.9.3
 scale,0,0,0:1.000000
 position,732,80,415:436
-boardp,63,81,679:355
+boardp,63,81,659:235
 spare_on,0,0,0:1
 osc_on,0,0,0:0
 useAlias,0,0,0:0

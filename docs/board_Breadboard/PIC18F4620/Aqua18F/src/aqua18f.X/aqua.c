@@ -198,7 +198,7 @@ int main() {
 
 
         lcd4_cmd(L_L1);
-        //imprime saídas
+        //imprime saÃ­das
 
 #ifdef DHT11
         lcd4_str("DHT:");

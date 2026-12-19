@@ -6,7 +6,7 @@ void soInit(void) {
     pinMode(SO_CLK_PIN, OUTPUT);
     pinMode(SO_DATA_PIN, OUTPUT);
 }
-//pulso de clock para habilitar os dados na s·ida
+//pulso de clock para habilitar os dados na s√°ida
 
 void PulseEnClock(void) {
     digitalWrite(SO_EN_PIN, HIGH);

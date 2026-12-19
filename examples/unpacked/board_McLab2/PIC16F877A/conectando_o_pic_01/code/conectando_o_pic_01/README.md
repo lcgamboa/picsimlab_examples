@@ -1,0 +1,9 @@
+# CONECTANDO O PIC - RECURSOS AVANÇADOS
+
+```
+;  ESTE SOFTWARE ESTÁ PREPARADO PARA LER QUATRO BOTÕES E TOCAR O BUZZER COM
+;  DURAÇÃO VARIÁVEL CONFORME A TECLA PRESSIONADA, ALÉM DE ACENDER O LED
+;  INDICANDO A ÚLTIMA TECLA PRESSIONADA.
+```
+
+[asm2-e01.asm](https://github.com/lcgamboa/picsimlab_examples/blob/master/docs/board_McLab2/PIC16F877A/conectando_o_pic16f877A_01/src/asm2-e01.asm)

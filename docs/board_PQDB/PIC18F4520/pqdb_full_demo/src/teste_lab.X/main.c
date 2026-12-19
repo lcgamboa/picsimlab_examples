@@ -16,7 +16,7 @@
 
 void main(void) {
 
-    //Cada linha é representada por um caracter
+    //Cada linha Ã© representada por um caracter
     char logo[48] = {
         0x01, 0x03, 0x03, 0x0E, 0x1C, 0x18, 0x08, 0x08, //0,0
         0x11, 0x1F, 0x00, 0x01, 0x1F, 0x12, 0x14, 0x1F, //0,1
@@ -28,7 +28,7 @@ void main(void) {
 
     lcdInit();
     int i;
-    lcdCommand(0x40); //Configura para a primeira posição de memória
+    lcdCommand(0x40); //Configura para a primeira posiÃ§Ã£o de memÃ³ria
     //Envia cada uma das linhas em ordem
     for (i = 0; i < 48; i++) {
         lcdChar(logo[i]);

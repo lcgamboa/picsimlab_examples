@@ -6,10 +6,10 @@
 
 static unsigned int keys;
 
-//vetor com o "nome" dos botıes
+//vetor com o "nome" dos bot√µes
 //U -> up, L -> left, D -> down, R -> right
 //S -> start, s -> select
-//a ordem È referente a posiÁ„o dos botıes
+//a ordem √© referente a posi√ß√£o dos bot√µes
 static const char charKey[] = {'U', 'L', 'D', 'R', 'S', 'X', 'A', 'B', 'Y', 's'};
 
 unsigned int kpRead(void) {
@@ -58,5 +58,5 @@ void kpInit(void) {
     soInit();
     pinMode(KEYPAD_1_PIN, INPUT);
     pinMode(KEYPAD_2_PIN, INPUT);
-    ADCON1 = 0b00001100; //apenas AN0 È analogico, a referencia È baseada na fonte
+    ADCON1 = 0b00001100; //apenas AN0 √© analogico, a referencia √© baseada na fonte
 }

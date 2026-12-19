@@ -4,7 +4,7 @@
 
    ########################################################################
 
-   Copyright (c) : 2011  Luis Claudio Gambôa Lopes
+   Copyright (c) : 2011  Luis Claudio GambÃ´a Lopes
 
    This program is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
@@ -63,7 +63,7 @@ void isrh() interrupt 1 {                                                       
   {
 //executada a cada 1 segundo
      T1CONbits.TMR1ON=0;
-     t1cont=(((unsigned int)TMR1H<<8)|(TMR1L))/7; //ventilador com 7 p�s
+     t1cont=(((unsigned int)TMR1H<<8)|(TMR1L))/7; //ventilador com 7 pï¿½s
      cnt=125; 
      TMR1H=0;
      TMR1L=0;
@@ -103,7 +103,7 @@ void main()
   lcd_cmd(L_L1);
   lcd_str("   Teste LCD");
 
-  lcd_cmd(0x40);//endere�o
+  lcd_cmd(0x40);//endereço
 
   lcd_dat(0x11);
   lcd_dat(0x19);
