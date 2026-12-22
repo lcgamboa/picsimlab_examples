@@ -1,14 +1,21 @@
 #!/bin/bash 
 rm -Rf ../help/ ../examples/
 mkdir -p "../help/"
-cd ../unpacked_exp/
-./compress.sh
-cd ../unpacked/
+#cd ../unpacked_exp/
+#./compress.sh
+#cd ../unpacked/
 echo "<!DOCTYPE html>" >> ../help/examples_index.html 
 echo "<html><head>" >> ../help/examples_index.html 
 echo "<title>PICSimLab Examples List</title>" >> ../help/examples_index.html 
 echo "<meta charset='utf-8' />" >> ../help/examples_index.html  
 echo "<meta content='width=device-width,initial-scale=1' name='viewport' />" >> ../help/examples_index.html
+echo "<meta name='description' content='PICSimLab Simulator Online version'>" >> ../help/examples_index.html 
+echo "<link rel='stylesheet' href='picsimlab.css'>" >> ../help/examples_index.html 
+echo "<link rel='icon' href='../favicon.ico' sizes='any'>" >> ../help/examples_index.html 
+echo "<link rel='icon' href='../favicon-32x32.png' sizes='32x32' type='image/png'>" >> ../help/examples_index.html 
+echo "<link rel='icon' href='../favicon-16x16.png' sizes='16x16' type='image/png'>" >> ../help/examples_index.html 
+echo "<link rel='apple-touch-icon' href='../apple-touch-icon.png' sizes='180x180'>" >> ../help/examples_index.html 
+echo "<link rel='manifest' href='../site.webmanifest'>"
 echo "<link href='picsimlab.css' rel='stylesheet' type='text/css' />" >> ../help/examples_index.html 
 echo "<link href='style.css' rel='stylesheet' type='text/css' />" >> ../help/examples_index.html  
 echo "<style>
@@ -72,7 +79,6 @@ echo "<style>
 echo "</head>" >> ../help/examples_index.html 
 echo "<body>" >> ../help/examples_index.html 
 echo "<script src='picsimlab.js' type='text/javascript'></script><nav class='TOC'>" >> ../help/examples_index.html 
-echo "<script data-goatcounter='https://4017.goatcounter.com/count' src='https://gc.zgo.at/count.js'></script>" >> ../help/examples_index.html
 echo "<span class='chapterToc'><a href='../'>Main</a></span>" >> ../help/examples_index.html 
 echo "<span class='chapterToc'><a href=\"board_Arduino_Uno.html\">Examples by boards</a></span>" >> ../help/examples_index.html 
 for board in `find * -maxdepth 0 -type d 2> /dev/null`
@@ -201,7 +207,6 @@ echo "<link href='style.css' rel='stylesheet' type='text/css' />" >> ../help/exa
 echo "</head>" >> ../help/examples_index_exp.html 
 echo "<body>" >> ../help/examples_index_exp.html 
 echo "<script src='picsimlab.js' type='text/javascript'></script><nav class='TOC'>" >> ../help/examples_index_exp.html
-echo "<script data-goatcounter='https://4017.goatcounter.com/count' src='https://gc.zgo.at/count.js'></script>" >> ../help/examples_index_exp.html
 cat ../unpacked_exp/exp.html >> ../help/examples_index_exp.html
 echo "</main><div class='footer'>Copyright © 2026 lcgamboa. Built with make4ht.</div></body></html>" >> ../help/examples_index_exp.html 
 cd ..

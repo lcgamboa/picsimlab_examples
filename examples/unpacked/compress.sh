@@ -15,7 +15,7 @@ do
     do
       echo "board: $board  proc: $proc  directory: $name"	
       mv $name picsimlab_workspace/
-      zip -rX $name.pzw picsimlab_workspace -x \*no_online \*.png \*.html "picsimlab_workspace/src/*" "picsimlab_workspace/src/"
+      zip -rX $name.pzw picsimlab_workspace -x \*no_online \*.png  \*.gif \*.html "picsimlab_workspace/src/*" "picsimlab_workspace/src/"
       mv picsimlab_workspace/ $name
     done
     mkdir -p "../../../pzw/$board/$proc/"
@@ -29,7 +29,7 @@ cd ..
 rsync -rvc pzw/ ../docs/pzw/
 rm -rf help/ 
 rm -rf pzw/
-rm -rf pzw_exp/
-rm -f  unpacked_exp/exp.html
+#rm -rf pzw_exp/
+#rm -f  unpacked_exp/exp.html
 
 cp ../docs/examples_index.html ../docs/index.html

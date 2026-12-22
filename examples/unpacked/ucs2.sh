@@ -12,6 +12,13 @@ for uc in "${ucs[@]}";do
   echo "<meta content='width=device-width,initial-scale=1' name='viewport' />" >> "$file"
   echo "<link href='picsimlab.css' rel='stylesheet' type='text/css' />" >> "$file" 
   echo "<link href='style.css' rel='stylesheet' type='text/css' />" >> "$file"  
+  echo "<meta name='description' content='PICSimLab Simulator Online version'>" >> $file 
+  echo "<link rel='stylesheet' href='picsimlab.css'>" >> $file 
+  echo "<link rel='icon' href='../favicon.ico' sizes='any'>" >> $file 
+  echo "<link rel='icon' href='../favicon-32x32.png' sizes='32x32' type='image/png'>" >> $file 
+  echo "<link rel='icon' href='../favicon-16x16.png' sizes='16x16' type='image/png'>" >> $file 
+  echo "<link rel='apple-touch-icon' href='../apple-touch-icon.png' sizes='180x180'>" >> $file 
+  echo "<link rel='manifest' href='../site.webmanifest'>" 
   echo "</head>" >> "$file" 
   echo "<body>" >> "$file" 
   echo "<nav class='TOC'>" >> "$file"
@@ -86,7 +93,6 @@ done
   done
   echo "</main>" >> "$file"
   echo "<script src='picsimlab.js' type='text/javascript'></script>" >> "$file"
-  echo "<script data-goatcounter='https://4017.goatcounter.com/count' src='https://gc.zgo.at/count.js'></script>" >> "$file"
   echo "<div class='footer'>Copyright © 2026 lcgamboa. Built with make4ht.</div></body></html>" >> "$file"
 
 done
